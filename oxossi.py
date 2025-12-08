@@ -19,7 +19,7 @@ import platform
 import subprocess
 from concurrent.futures import ThreadPoolExecutor
 
-APP_TITLE = "Oxossi SOC Suite v4.0 - Leonardo Reis"
+APP_TITLE = "Oxossi SOC Suite v4.0"
 APP_SIZE = "1080x780"
 
 COMMON_PORTS = {
@@ -842,3 +842,4 @@ class SOCApp(tk.Tk):
 if __name__ == "__main__":
     app = SOCApp()
     app.mainloop()
+
